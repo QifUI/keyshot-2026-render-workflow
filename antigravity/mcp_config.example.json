@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "keyshot": {
+      "command": "npx",
+      "args": ["-y", "keyshot-mcp@1.0.1"],
+      "env": {
+        "KEYSHOT_HEADLESS_EXE": "C:/Program Files/KeyShot Studio/bin/keyshot_headless.exe"
+      }
+    }
+  }
+}

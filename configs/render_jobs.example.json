@@ -1,0 +1,46 @@
+{
+  "output_dir": "./outputs",
+  "default_quality": "standard",
+  "presets": {
+    "preview": {
+      "width": 1024,
+      "height": 768,
+      "samples": 32,
+      "ray_bounces": 6,
+      "alpha": false
+    },
+    "standard": {
+      "width": 1920,
+      "height": 1440,
+      "samples": 128,
+      "ray_bounces": 12,
+      "alpha": false
+    },
+    "final": {
+      "width": 3840,
+      "height": 2880,
+      "samples": 256,
+      "ray_bounces": 16,
+      "alpha": true
+    }
+  },
+  "jobs": [
+    {
+      "name": "product_a",
+      "scene": "D:/Projects/product_a/scene.bip",
+      "cameras": ["ALL"],
+      "quality": "preview",
+      "format": "png"
+    },
+    {
+      "name": "product_b_hero",
+      "scene": "D:/Projects/product_b/scene.bip",
+      "cameras": ["Hero_45", "Front_Ortho", "Top_Ortho"],
+      "quality": "final",
+      "format": "png",
+      "width": 2560,
+      "height": 1920,
+      "samples": 192
+    }
+  ]
+}

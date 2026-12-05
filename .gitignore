@@ -1,0 +1,4 @@
+outputs/
+configs/render_jobs.json
+__pycache__/
+*.pyc
