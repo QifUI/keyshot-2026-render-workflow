@@ -1,5 +1,10 @@
 # KeyShot Studio 2026 Headless Batch Render Workflow (for Antigravity)
 
+> **工业设计 AI 流水线 · 第 4 步（渲染下游）** — 配合 [**白模工坊 `QifUI/baimo-workshop`**](https://github.com/QifUI/baimo-workshop) 食用：
+> `产品实拍图 → baimo-workshop（5 视图白模 + 1:1 毫米 CAD 底图）→ Rhino / Blender 建模 → 本仓库（KeyShot 2026 无头批量渲染）`
+>
+> **Industrial Design AI Pipeline · Step 4**: Headless MCP & JSON-manifest batch rendering workflow for **KeyShot Studio 2026** + **Antigravity**, designed as the downstream rendering stage for [`QifUI/baimo-workshop`](https://github.com/QifUI/baimo-workshop).
+
 面向 **KeyShot Studio 2026** + **Antigravity（反重力）** 的后台无头批量出图工作流套件，支持两种互补方式：
 
 1. **Antigravity MCP 智能体模式**：接入 [`truman-t3/keyshot-mcp`](https://github.com/truman-t3/keyshot-mcp) + 内置 `.agent/skills/keyshot-batch-render/SKILL.md`，用自然语言检查场景、预览审图、批量出图。
